@@ -2,7 +2,7 @@
 
 A reproducible pipeline for benchmarking RNA virus/phage detection tools on metagenomic sequencing data, using a spike-in simulation framework with known ground truth.
 
-This is a **sanitised, self-contained extract** of the benchmarking component of my MSc thesis (*Systematic Evaluation of RNA Virus Detection Approaches in VLP-Enriched Metagenomics Data from a Human Birth Cohort*, Vatanen Lab, University of Helsinki, HiLIFE, 2025–2026). The thesis analysed real reads from an unpublished birth-cohort study; that part is not included here. What **is** included is the part of the pipeline that never touches cohort data: synthetic ground-truth generation, the detection-tool wrappers, and the true/false-positive-rate analysis, all with cohort-specific paths, project identifiers, and sample IDs replaced by placeholders.
+This is a **sanitised, self-contained extract** of the benchmarking component of my Master's thesis on metagenomic RNA virus detection, completed at the University of Helsinki. The thesis analysed real reads from an unpublished birth-cohort study; that part is not included here. What **is** included is the part of the pipeline that never touches cohort data: synthetic ground-truth generation, the detection-tool wrappers, and the true/false-positive-rate analysis, all with cohort-specific paths, project identifiers, and sample IDs replaced by placeholders.
 
 ## What this demonstrates
 
